@@ -1,5 +1,7 @@
 # @askrjs/server
 
+> **Archived.** Development has moved to [askrjs/askr/packages/server](https://github.com/askrjs/askr/tree/main/packages/server). Please open [issues](https://github.com/askrjs/askr/issues) and [pull requests](https://github.com/askrjs/askr/pulls) there.
+
 [![CI](https://github.com/askrjs/askr-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/askrjs/askr-server/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/%40askrjs%2Fserver.svg)](https://www.npmjs.com/package/@askrjs/server)
 
